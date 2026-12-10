@@ -1,0 +1,7 @@
+fastmcp
+mcp
+pandas
+mplfinance
+httpx
+async-lru
+python-dotenv

@@ -1,0 +1,19 @@
+{
+  "portfolio": {
+    "TSLA": {
+      "Quantity": 7,
+      "BuyPrice": 424.25714285714287,
+      "StopLoss_pct": 0.03
+    },
+    "NVDA": {
+      "Quantity": 7,
+      "BuyPrice": 181.2,
+      "StopLoss_pct": 0.04
+    },
+    "MSFT": {
+      "Quantity": 3,
+      "BuyPrice": 409.3,
+      "StopLoss_pct": 0.03
+    }
+  }
+}
